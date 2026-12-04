@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "revision": "academy-2027-initial-distribution-map-v1",
+  "scenarios": {
+    "official": [
+      {
+        "practiceId": "academy-2027:angular:w01:session-a:practice",
+        "version": 4,
+        "sha256": "f9e1a3b6b8c46133ec78364a9da68279d09ccc187cd6b7c28369b7f2bc649a40",
+        "path": "2027/semana-01-componentes-standalone/practica-01-gestor-de-soporte",
+        "runtimes": [
+          {
+            "name": "node",
+            "version": "26.12.1"
+          }
+        ]
+      }
+    ],
+    "learner": []
+  }
+}

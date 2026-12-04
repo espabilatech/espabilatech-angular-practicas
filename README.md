@@ -1,10 +1,10 @@
 # Angular — EspabilaTech
 
-Itinerario de 26 semanas. Las prácticas se publicarán de forma progresiva; cada semana incluirá instrucciones, código inicial, solución y criterios de aceptación.
+La secuencia de 26 semanas que sigue es una propuesta orientativa, no un calendario aprobado. Solo la práctica piloto de Semana 1 está disponible actualmente.
 
-## Plan
+## Propuesta de itinerario
 
-La versión y su compatibilidad con Node se fijarán tras verificar el entorno de pruebas y el soporte oficial.
+La versión y los requisitos de Node se indican en cada práctica publicada.
 
 1. Angular CLI y primer componente standalone.
 2. Templates e interpolación.
@@ -33,7 +33,8 @@ La versión y su compatibilidad con Node se fijarán tras verificar el entorno d
 25. Organización, calidad y revisión.
 26. Proyecto integrador.
 
+## Práctica piloto disponible
 
-## Cómo participar
+Semana 1 · Componentes Angular standalone. Consulta [las instrucciones de la práctica](./2027/semana-01-componentes-standalone/README.md) y descarga el ZIP enlazado desde allí.
 
-Cuando esté disponible una semana, consulta su README, trabaja en `starter/`, verifica los criterios de aceptación y compara después con `solution/`.
+El paquete incluye el starter y las instrucciones; el alumno lo importa en su propio repositorio. La práctica no contiene una solución del instructor.

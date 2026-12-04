@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "coreRevision": "draft-2026-12-04-v3-academic-identities",
+  "catalogRevision": "academy-2027-initial-distribution-map-v1",
+  "trackId": "angular",
+  "releases": [
+    {
+      "artifactId": "academy-2027:angular:w01:session-a:practice",
+      "version": 4,
+      "sourceManifestSha256": "f9e1a3b6b8c46133ec78364a9da68279d09ccc187cd6b7c28369b7f2bc649a40",
+      "packageSha256": "949394f733722299635dc1a9fc9a7692db9f1391c9d8c92c9a83b228199f3d8c",
+      "packageName": "practica-v4.zip",
+      "files": 24,
+      "publicationApproved": true,
+      "trackId": "angular",
+      "editionId": "academy-2027",
+      "week": 1,
+      "sessionId": "academy-2027:angular:w01:session-a",
+      "approvedForPublication": true,
+      "publicationStatus": "published",
+      "runtimes": [
+        {
+          "name": "node",
+          "version": "26.12.1"
+        }
+      ],
+      "folderPath": "2027/semana-01-componentes-standalone/practica-01-gestor-de-soporte"
+    }
+  ]
+}
